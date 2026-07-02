@@ -1,0 +1,1278 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CmostStudy xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Guid>2f56e73f-989e-47b2-80c9-57aacfd93deb</Guid>
+  <MyCreatorInfo>
+    <Major>2024</Major>
+    <Minor>20</Minor>
+    <Build>611</Build>
+    <Revision>1318</Revision>
+  </MyCreatorInfo>
+  <UserRatingDescriptions />
+  <CombinedHistogramSettings>
+    <SelectedObjFunction />
+    <SelectedModels />
+    <CategoryNumber>10</CategoryNumber>
+    <ColorPaletteName />
+  </CombinedHistogramSettings>
+  <Comments />
+  <Input>
+    <Guid>78e66858-22d9-4e13-935a-fe06d39ec1e3</Guid>
+    <BlackBoxContainer>
+      <Guid>90abf27f-c386-49cd-b454-dac2c3f38d88</Guid>
+      <BlackBoxes>
+        <BlackBox xsi:type="LegacyBox">
+          <Guid>59f1511d-38de-4613-a137-f8df6190f6f6</Guid>
+          <BlockUbas />
+          <LinearPathInfos />
+          <WellTrajectoryFileInfos />
+          <BlackBoxList>
+            <string>CmmIsEmpty</string>
+          </BlackBoxList>
+          <SimulatorVersion>2024.20</SimulatorVersion>
+          <NProcessorsPerJob>1</NProcessorsPerJob>
+          <SimulatorSwitches>-sr3</SimulatorSwitches>
+          <MaxJobRunTimeHours>720</MaxJobRunTimeHours>
+          <SimulatorLicenseDiscount>true</SimulatorLicenseDiscount>
+          <BaseCaseMetadata>
+            <SimulationResultURI>E:\Projects\RO\CMG\SimpleSynthetic\en\En1\SimpleSynthetic1-2.sr3</SimulationResultURI>
+            <LoadTimeStampUtc>2026-03-31T15:06:40.541031Z</LoadTimeStampUtc>
+            <Simulator>GEM</Simulator>
+            <StartDateTime>2022-01-01T00:00:00</StartDateTime>
+            <StopDateTime>2022-02-21T00:00:00</StopDateTime>
+            <SimResultPreferredUnits>
+              <UnitDefinition>
+                <Dimensionality>1</Dimensionality>
+                <UnitString>day</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>2</Dimensionality>
+                <UnitString>C</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>3</Dimensionality>
+                <UnitString>kPa</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>4</Dimensionality>
+                <UnitString>m</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>5</Dimensionality>
+                <UnitString>m3</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>6</Dimensionality>
+                <UnitString>md</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>7</Dimensionality>
+                <UnitString>kg</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>8</Dimensionality>
+                <UnitString>gmole</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>9</Dimensionality>
+                <UnitString>cp</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>10</Dimensionality>
+                <UnitString>J</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>11</Dimensionality>
+                <UnitString>m3</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>12</Dimensionality>
+                <UnitString>m3</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>13</Dimensionality>
+                <UnitString>day</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>14</Dimensionality>
+                <UnitString>dyne/cm</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>15</Dimensionality>
+                <UnitString>A</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>16</Dimensionality>
+                <UnitString>J/day</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>17</Dimensionality>
+                <UnitString>V</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>18</Dimensionality>
+                <UnitString>ohm</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>19</Dimensionality>
+                <UnitString>S/m</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>20</Dimensionality>
+                <UnitString>J</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>21</Dimensionality>
+                <UnitString>C</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>22</Dimensionality>
+                <UnitString>cm2/s</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>23</Dimensionality>
+                <UnitString>kg/m3</UnitString>
+              </UnitDefinition>
+              <UnitDefinition>
+                <Dimensionality>24</Dimensionality>
+                <UnitString>gmole/m3</UnitString>
+              </UnitDefinition>
+            </SimResultPreferredUnits>
+            <GridDimensions>
+              <IJKDims>
+                <ReservoirName />
+                <Source>Reservoir</Source>
+                <NI>61</NI>
+                <NJ>61</NJ>
+                <NK>1</NK>
+              </IJKDims>
+            </GridDimensions>
+            <Origins2018>
+              <Origin>
+                <Source>Reservoir</Source>
+                <Type>WELLS</Type>
+                <OriginNames>
+                  <string>CO2_INJECTOR</string>
+                  <string>PROD</string>
+                </OriginNames>
+                <PropertyNames>
+                  <string>Bottom Hole Fluid Rate RC</string>
+                  <string>Cumulative Bottom Hole Fluid RC</string>
+                  <string>Cumulative Gas Mass(CO2) SC</string>
+                  <string>Cumulative Gas Mass(CH4) SC</string>
+                  <string>Cumulative Gas Moles(CO2) SC</string>
+                  <string>Cumulative Gas Moles(CH4) SC</string>
+                  <string>Cumulative Gas Oil Ratio SC</string>
+                  <string>Cumulative Gas Phase Moles SC</string>
+                  <string>Cumulative Gas RC</string>
+                  <string>Cumulative Gas SC</string>
+                  <string>Cumulative INL Mass(CO2) SC</string>
+                  <string>Cumulative INL Mass(CH4) SC</string>
+                  <string>Cumulative INL Moles(CO2) SC</string>
+                  <string>Cumulative INL Moles(CH4) SC</string>
+                  <string>Cumulative INL SC</string>
+                  <string>Cumulative Liquid RC</string>
+                  <string>Cumulative Liquid SC</string>
+                  <string>Cumulative Oil Mass(CO2) SC</string>
+                  <string>Cumulative Oil Mass(CH4) SC</string>
+                  <string>Cumulative Oil Moles(CO2) SC</string>
+                  <string>Cumulative Oil Moles(CH4) SC</string>
+                  <string>Cumulative Oil Phase Moles SC</string>
+                  <string>Cumulative Oil RC</string>
+                  <string>Cumulative Oil SC</string>
+                  <string>Cumulative WOR SC</string>
+                  <string>Cumulative WTG Mass(CO2) SC</string>
+                  <string>Cumulative WTG Mass(CH4) SC</string>
+                  <string>Cumulative WTG Moles(CO2) SC</string>
+                  <string>Cumulative WTG Moles(CH4) SC</string>
+                  <string>Cumulative WTG Phase Moles SC</string>
+                  <string>Cumulative WTG SC</string>
+                  <string>Cumulative Water RC</string>
+                  <string>Cumulative Water SC</string>
+                  <string>Cumulative lift gas injected per well</string>
+                  <string>Fluid Rate SC</string>
+                  <string>Fluid Rate SC - Instantaneous On-time</string>
+                  <string>Gas INL Ratio SC</string>
+                  <string>Gas Mass Rate(CO2) SC</string>
+                  <string>Gas Mass Rate(CH4) SC</string>
+                  <string>Gas Mole Frac(CO2) SC</string>
+                  <string>Gas Mole Frac(CH4) SC</string>
+                  <string>Gas Mole Rate SC</string>
+                  <string>Gas Mole Rate(CO2) SC</string>
+                  <string>Gas Mole Rate(CH4) SC</string>
+                  <string>Gas Oil Ratio RC</string>
+                  <string>Gas Oil Ratio SC</string>
+                  <string>Gas Rate RC</string>
+                  <string>Gas Rate SC</string>
+                  <string>Gas Rate SC - Daily</string>
+                  <string>Gas Rate SC - Instantaneous On-time</string>
+                  <string>Gas Rate SC - Monthly</string>
+                  <string>Gas Rate SC - Quarterly</string>
+                  <string>Gas Rate SC - Weekly</string>
+                  <string>Gas Rate SC - Yearly</string>
+                  <string>Gas Water Ratio RC</string>
+                  <string>Gas Water Ratio SC</string>
+                  <string>Gas Wet Gas Ratio SC</string>
+                  <string>INL Mass Rate(CO2) SC</string>
+                  <string>INL Mass Rate(CH4) SC</string>
+                  <string>INL Mole Rate(CO2) SC</string>
+                  <string>INL Mole Rate(CH4) SC</string>
+                  <string>INL Oil Ratio SC</string>
+                  <string>INL Rate SC</string>
+                  <string>INL Rate SC - Instantaneous On-time</string>
+                  <string>INL Rate SC - Monthly</string>
+                  <string>INL Rate SC - Quarterly</string>
+                  <string>INL Rate SC - Weekly</string>
+                  <string>INL Rate SC - Yearly</string>
+                  <string>INL Wet Gas Ratio SC</string>
+                  <string>Lift Gas Rate SC</string>
+                  <string>Lift Gas Rate SC - Instantaneous On-time</string>
+                  <string>Liquid Rate RC</string>
+                  <string>Liquid Rate SC</string>
+                  <string>Liquid Rate SC - Daily</string>
+                  <string>Liquid Rate SC - Instantaneous On-time</string>
+                  <string>Liquid Rate SC - Monthly</string>
+                  <string>Liquid Rate SC - Quarterly</string>
+                  <string>Liquid Rate SC - Weekly</string>
+                  <string>Liquid Rate SC - Yearly</string>
+                  <string>Oil Cut RC</string>
+                  <string>Oil Cut SC</string>
+                  <string>Oil Cut SC - %</string>
+                  <string>Oil Gas Ratio SC</string>
+                  <string>Oil Mass Rate(CO2) SC</string>
+                  <string>Oil Mass Rate(CH4) SC</string>
+                  <string>Oil Mole Frac(CO2) SC</string>
+                  <string>Oil Mole Frac(CH4) SC</string>
+                  <string>Oil Mole Rate SC</string>
+                  <string>Oil Mole Rate(CO2) SC</string>
+                  <string>Oil Mole Rate(CH4) SC</string>
+                  <string>Oil Rate RC</string>
+                  <string>Oil Rate SC</string>
+                  <string>Oil Rate SC - Daily</string>
+                  <string>Oil Rate SC - Instantaneous On-time</string>
+                  <string>Oil Rate SC - Monthly</string>
+                  <string>Oil Rate SC - Quarterly</string>
+                  <string>Oil Rate SC - Weekly</string>
+                  <string>Oil Rate SC - Yearly</string>
+                  <string>On-time Fraction</string>
+                  <string>Period Gas Production - Monthly SC</string>
+                  <string>Period Gas Production - Yearly SC</string>
+                  <string>Period INL Production - Monthly SC</string>
+                  <string>Period INL Production - Yearly SC</string>
+                  <string>Period Oil Production - Monthly SC</string>
+                  <string>Period Oil Production - Yearly SC</string>
+                  <string>Period WTG Production - Monthly SC</string>
+                  <string>Period WTG Production - Yearly SC</string>
+                  <string>Period Water Production - Monthly SC</string>
+                  <string>Period Water Production - Yearly SC</string>
+                  <string>WTG Mass Rate(CO2) SC</string>
+                  <string>WTG Mass Rate(CH4) SC</string>
+                  <string>WTG Molar Rate SC</string>
+                  <string>WTG Mole Frac(CO2) SC</string>
+                  <string>WTG Mole Frac(CH4) SC</string>
+                  <string>WTG Mole Rate SC</string>
+                  <string>WTG Mole Rate(CO2) SC</string>
+                  <string>WTG Mole Rate(CH4) SC</string>
+                  <string>WTG Rate SC</string>
+                  <string>WTG Rate SC - Instantaneous On-time</string>
+                  <string>WTG Rate SC - Monthly</string>
+                  <string>WTG Rate SC - Quarterly</string>
+                  <string>WTG Rate SC - Weekly</string>
+                  <string>WTG Rate SC - Yearly</string>
+                  <string>Water Cut RC</string>
+                  <string>Water Cut SC</string>
+                  <string>Water Cut SC - %</string>
+                  <string>Water Gas Ratio RC</string>
+                  <string>Water Gas Ratio SC</string>
+                  <string>Water INL Ratio SC</string>
+                  <string>Water Oil Ratio RC</string>
+                  <string>Water Oil Ratio SC</string>
+                  <string>Water Rate RC</string>
+                  <string>Water Rate SC</string>
+                  <string>Water Rate SC - Daily</string>
+                  <string>Water Rate SC - Instantaneous On-time</string>
+                  <string>Water Rate SC - Monthly</string>
+                  <string>Water Rate SC - Quarterly</string>
+                  <string>Water Rate SC - Weekly</string>
+                  <string>Water Rate SC - Yearly</string>
+                  <string>Water Wet Gas Ratio SC</string>
+                  <string>Well BHP Derivative</string>
+                  <string>Well Block Pres. Derivative</string>
+                  <string>Well Block Pressure</string>
+                  <string>Well Bottom-hole Pressure</string>
+                  <string>Well Cumulative Open On-time</string>
+                  <string>Well Head Pres. Derivative</string>
+                  <string>Well Head Pressure</string>
+                  <string>Well Mobility-Weighted Datum Pressure</string>
+                  <string>Well Open Fraction - Monthly</string>
+                  <string>Well Open Fraction - Quarterly</string>
+                  <string>Well Open Fraction - Weekly</string>
+                  <string>Well Open Fraction - Yearly</string>
+                  <string>Well bottom hole temperature</string>
+                  <string>Well operating mode</string>
+                  <string>Well state</string>
+                  <string>Well-head temperature</string>
+                </PropertyNames>
+              </Origin>
+              <Origin>
+                <Source>Reservoir</Source>
+                <Type>GROUPS</Type>
+                <OriginNames>
+                  <string>Default-Field-INJ</string>
+                  <string>Default-Field-PRO</string>
+                </OriginNames>
+                <PropertyNames>
+                  <string>Bottom Hole Fluid Rate RC</string>
+                  <string>Cumulative Bottom Hole Fluid RC</string>
+                  <string>Cumulative Gas Mass(CO2) SC</string>
+                  <string>Cumulative Gas Mass(CH4) SC</string>
+                  <string>Cumulative Gas Moles(CO2) SC</string>
+                  <string>Cumulative Gas Moles(CH4) SC</string>
+                  <string>Cumulative Gas Oil Ratio SC</string>
+                  <string>Cumulative Gas Phase Moles SC</string>
+                  <string>Cumulative Gas RC</string>
+                  <string>Cumulative Gas SC</string>
+                  <string>Cumulative INL Mass(CO2) SC</string>
+                  <string>Cumulative INL Mass(CH4) SC</string>
+                  <string>Cumulative INL Moles(CO2) SC</string>
+                  <string>Cumulative INL Moles(CH4) SC</string>
+                  <string>Cumulative INL SC</string>
+                  <string>Cumulative Liquid RC</string>
+                  <string>Cumulative Liquid SC</string>
+                  <string>Cumulative Oil Mass(CO2) SC</string>
+                  <string>Cumulative Oil Mass(CH4) SC</string>
+                  <string>Cumulative Oil Moles(CO2) SC</string>
+                  <string>Cumulative Oil Moles(CH4) SC</string>
+                  <string>Cumulative Oil Phase Moles SC</string>
+                  <string>Cumulative Oil RC</string>
+                  <string>Cumulative Oil SC</string>
+                  <string>Cumulative WOR SC</string>
+                  <string>Cumulative WTG Mass(CO2) SC</string>
+                  <string>Cumulative WTG Mass(CH4) SC</string>
+                  <string>Cumulative WTG Moles(CO2) SC</string>
+                  <string>Cumulative WTG Moles(CH4) SC</string>
+                  <string>Cumulative WTG Phase Moles SC</string>
+                  <string>Cumulative WTG SC</string>
+                  <string>Cumulative Water RC</string>
+                  <string>Cumulative Water SC</string>
+                  <string>Fluid Rate SC</string>
+                  <string>Fluid Rate SC - Instantaneous On-time</string>
+                  <string>Gas INL Ratio SC</string>
+                  <string>Gas Injection Manifold Pressure</string>
+                  <string>Gas Injection Surface Pressure</string>
+                  <string>Gas Mass Rate(CO2) SC</string>
+                  <string>Gas Mass Rate(CH4) SC</string>
+                  <string>Gas Mole Frac(CO2) SC</string>
+                  <string>Gas Mole Frac(CH4) SC</string>
+                  <string>Gas Mole Rate SC</string>
+                  <string>Gas Mole Rate(CO2) SC</string>
+                  <string>Gas Mole Rate(CH4) SC</string>
+                  <string>Gas Oil Ratio RC</string>
+                  <string>Gas Oil Ratio SC</string>
+                  <string>Gas Rate RC</string>
+                  <string>Gas Rate SC</string>
+                  <string>Gas Rate SC - Daily</string>
+                  <string>Gas Rate SC - Instantaneous On-time</string>
+                  <string>Gas Rate SC - Monthly</string>
+                  <string>Gas Rate SC - Quarterly</string>
+                  <string>Gas Rate SC - Weekly</string>
+                  <string>Gas Rate SC - Yearly</string>
+                  <string>Gas Water Ratio RC</string>
+                  <string>Gas Water Ratio SC</string>
+                  <string>Gas Wet Gas Ratio SC</string>
+                  <string>INL Mass Rate(CO2) SC</string>
+                  <string>INL Mass Rate(CH4) SC</string>
+                  <string>INL Mole Rate(CO2) SC</string>
+                  <string>INL Mole Rate(CH4) SC</string>
+                  <string>INL Oil Ratio SC</string>
+                  <string>INL Rate SC</string>
+                  <string>INL Rate SC - Instantaneous On-time</string>
+                  <string>INL Rate SC - Monthly</string>
+                  <string>INL Rate SC - Quarterly</string>
+                  <string>INL Rate SC - Weekly</string>
+                  <string>INL Rate SC - Yearly</string>
+                  <string>INL Wet Gas Ratio SC</string>
+                  <string>Liquid Rate RC</string>
+                  <string>Liquid Rate SC</string>
+                  <string>Liquid Rate SC - Daily</string>
+                  <string>Liquid Rate SC - Instantaneous On-time</string>
+                  <string>Liquid Rate SC - Monthly</string>
+                  <string>Liquid Rate SC - Quarterly</string>
+                  <string>Liquid Rate SC - Weekly</string>
+                  <string>Liquid Rate SC - Yearly</string>
+                  <string>Number of Open Wells in Group</string>
+                  <string>Oil Cut RC</string>
+                  <string>Oil Cut SC</string>
+                  <string>Oil Cut SC - %</string>
+                  <string>Oil Gas Ratio SC</string>
+                  <string>Oil Mass Rate(CO2) SC</string>
+                  <string>Oil Mass Rate(CH4) SC</string>
+                  <string>Oil Mole Frac(CO2) SC</string>
+                  <string>Oil Mole Frac(CH4) SC</string>
+                  <string>Oil Mole Rate SC</string>
+                  <string>Oil Mole Rate(CO2) SC</string>
+                  <string>Oil Mole Rate(CH4) SC</string>
+                  <string>Oil Rate RC</string>
+                  <string>Oil Rate SC</string>
+                  <string>Oil Rate SC - Daily</string>
+                  <string>Oil Rate SC - Instantaneous On-time</string>
+                  <string>Oil Rate SC - Monthly</string>
+                  <string>Oil Rate SC - Quarterly</string>
+                  <string>Oil Rate SC - Weekly</string>
+                  <string>Oil Rate SC - Yearly</string>
+                  <string>On-time Fraction</string>
+                  <string>Period Gas Production - Monthly SC</string>
+                  <string>Period Gas Production - Yearly SC</string>
+                  <string>Period INL Production - Monthly SC</string>
+                  <string>Period INL Production - Yearly SC</string>
+                  <string>Period Oil Production - Monthly SC</string>
+                  <string>Period Oil Production - Yearly SC</string>
+                  <string>Period WTG Production - Monthly SC</string>
+                  <string>Period WTG Production - Yearly SC</string>
+                  <string>Period Water Production - Monthly SC</string>
+                  <string>Period Water Production - Yearly SC</string>
+                  <string>Production Manifold Pressure</string>
+                  <string>Production Surface Pressure</string>
+                  <string>Voidage Rate Ratio Inj/Prod RC</string>
+                  <string>WTG Mass Rate(CO2) SC</string>
+                  <string>WTG Mass Rate(CH4) SC</string>
+                  <string>WTG Molar Rate SC</string>
+                  <string>WTG Mole Frac(CO2) SC</string>
+                  <string>WTG Mole Frac(CH4) SC</string>
+                  <string>WTG Mole Rate SC</string>
+                  <string>WTG Mole Rate(CO2) SC</string>
+                  <string>WTG Mole Rate(CH4) SC</string>
+                  <string>WTG Rate SC</string>
+                  <string>WTG Rate SC - Instantaneous On-time</string>
+                  <string>WTG Rate SC - Monthly</string>
+                  <string>WTG Rate SC - Quarterly</string>
+                  <string>WTG Rate SC - Weekly</string>
+                  <string>WTG Rate SC - Yearly</string>
+                  <string>Water Cut RC</string>
+                  <string>Water Cut SC</string>
+                  <string>Water Cut SC - %</string>
+                  <string>Water Gas Ratio RC</string>
+                  <string>Water Gas Ratio SC</string>
+                  <string>Water INL Ratio SC</string>
+                  <string>Water Injection Manifold Pressure</string>
+                  <string>Water Injection Surface Pressure</string>
+                  <string>Water Oil Ratio RC</string>
+                  <string>Water Oil Ratio SC</string>
+                  <string>Water Rate RC</string>
+                  <string>Water Rate SC</string>
+                  <string>Water Rate SC - Daily</string>
+                  <string>Water Rate SC - Instantaneous On-time</string>
+                  <string>Water Rate SC - Monthly</string>
+                  <string>Water Rate SC - Quarterly</string>
+                  <string>Water Rate SC - Weekly</string>
+                  <string>Water Rate SC - Yearly</string>
+                  <string>Water Wet Gas Ratio SC</string>
+                  <string>Well Cumulative Open On-time</string>
+                  <string>Well Open Fraction - Monthly</string>
+                  <string>Well Open Fraction - Quarterly</string>
+                  <string>Well Open Fraction - Weekly</string>
+                  <string>Well Open Fraction - Yearly</string>
+                </PropertyNames>
+              </Origin>
+              <Origin>
+                <Source>Reservoir</Source>
+                <Type>SPECIALS</Type>
+                <OriginNames>
+                  <string>Special History</string>
+                </OriginNames>
+                <PropertyNames>
+                  <string>CO2 Aqueous Ions (mol)</string>
+                  <string>CO2 Dissolved (mol)</string>
+                  <string>CO2 Gas (mol)</string>
+                  <string>CO2 Liquid (mol)</string>
+                  <string>CO2 Super-Critical (mol)</string>
+                  <string>CO2 Trapped (mol)</string>
+                  <string>CO2 in Minerals (mol)</string>
+                </PropertyNames>
+              </Origin>
+              <Origin>
+                <Source>Reservoir</Source>
+                <Type>SECTORS</Type>
+                <OriginNames>
+                  <string>FIELD</string>
+                </OriginNames>
+                <PropertyNames>
+                  <string>Aqueous Component Moles SCTR(CO2)</string>
+                  <string>Aqueous Component Moles SCTR(CH4)</string>
+                  <string>Aqueous Component Moles SCTR(WATER)</string>
+                  <string>Aquf Water Influx SCTR</string>
+                  <string>Ave DAPRE HC POVO SCTR</string>
+                  <string>Ave Datum Pres POVO SCTR</string>
+                  <string>Ave Pres HC POVO SCTR</string>
+                  <string>Ave Pres POVO SCTR</string>
+                  <string>Average Temperature SCTR</string>
+                  <string>Cumulative Gas Inje. Moles(CO2) SC</string>
+                  <string>Cumulative Gas Inje. Moles(CH4) SC</string>
+                  <string>Cumulative Gas Phase Prod. Moles SC</string>
+                  <string>Cumulative Gas Prod. Moles(CO2) SC</string>
+                  <string>Cumulative Gas Prod. Moles(CH4) SC</string>
+                  <string>Cumulative INL Phase Prod. Moles SC</string>
+                  <string>Cumulative INL Prod. Moles(CO2) SC</string>
+                  <string>Cumulative INL Prod. Moles(CH4) SC</string>
+                  <string>Cumulative Oil Phase Prod. Moles SC</string>
+                  <string>Cumulative Oil Prod. Moles(CO2) SC</string>
+                  <string>Cumulative Oil Prod. Moles(CH4) SC</string>
+                  <string>Cumulative WTG Phase Prod. Moles SC</string>
+                  <string>Gas Ave Sat SCTR</string>
+                  <string>Gas Component Moles SCTR(CO2)</string>
+                  <string>Gas Component Moles SCTR(CH4)</string>
+                  <string>Gas Inje Cum SCTR</string>
+                  <string>Gas Inje Rate SCTR</string>
+                  <string>Gas Molar Inje. Rate(CO2) SC</string>
+                  <string>Gas Molar Inje. Rate(CH4) SC</string>
+                  <string>Gas Molar Prod. Rate(CO2) SC</string>
+                  <string>Gas Molar Prod. Rate(CH4) SC</string>
+                  <string>Gas Mole Fraction(CO2) SC</string>
+                  <string>Gas Mole Fraction(CH4) SC</string>
+                  <string>Gas Moles IPF(CO2)</string>
+                  <string>Gas Moles IPF(CH4)</string>
+                  <string>Gas Oil Ratio SCTR</string>
+                  <string>Gas Phase Molar Prod. Rate SC</string>
+                  <string>Gas Prod Cum SCTR</string>
+                  <string>Gas Prod Rate SCTR</string>
+                  <string>Gas Recovery Factor SCTR</string>
+                  <string>Gas Recovery Factor old SCTR</string>
+                  <string>Gas Volume RC SCTR</string>
+                  <string>Gas Volume SC SCTR</string>
+                  <string>HC Pore Volume SCTR</string>
+                  <string>INL Molar Prod. Rate(CO2) SC</string>
+                  <string>INL Molar Prod. Rate(CH4) SC</string>
+                  <string>INL Mole Fraction(CO2) SC</string>
+                  <string>INL Mole Fraction(CH4) SC</string>
+                  <string>INL Moles IPF(CO2)</string>
+                  <string>INL Moles IPF(CH4)</string>
+                  <string>INL Phase Molar Prod. Rate SC</string>
+                  <string>INL Prod Cum SCTR</string>
+                  <string>INL Prod Rate SCTR</string>
+                  <string>INL Recovery Factor SCTR</string>
+                  <string>INL Recovery Factor old SCTR</string>
+                  <string>INL Volume SC SCTR</string>
+                  <string>Liquid Prod Cum SCTR</string>
+                  <string>Liquid Prod Rate SCTR</string>
+                  <string>Oil Ave Sat SCTR</string>
+                  <string>Oil Component Moles SCTR(CO2)</string>
+                  <string>Oil Component Moles SCTR(CH4)</string>
+                  <string>Oil Molar Prod. Rate(CO2) SC</string>
+                  <string>Oil Molar Prod. Rate(CH4) SC</string>
+                  <string>Oil Mole Fraction(CO2) SC</string>
+                  <string>Oil Mole Fraction(CH4) SC</string>
+                  <string>Oil Moles IPF(CO2)</string>
+                  <string>Oil Moles IPF(CH4)</string>
+                  <string>Oil Phase Molar Prod. Rate SC</string>
+                  <string>Oil Prod Cum SCTR</string>
+                  <string>Oil Prod Rate SCTR</string>
+                  <string>Oil Recovery Factor SCTR</string>
+                  <string>Oil Recovery Factor old SCTR</string>
+                  <string>Oil Volume RC SCTR</string>
+                  <string>Oil Volume SC SCTR</string>
+                  <string>Pore Volume SCTR</string>
+                  <string>WTG Phase Molar Prod. Rate SC</string>
+                  <string>Water Ave Sat SCTR</string>
+                  <string>Water Cut SCTR</string>
+                  <string>Water Cut SCTR - %</string>
+                  <string>Water Gas Ratio SCTR</string>
+                  <string>Water Inje Cum SCTR</string>
+                  <string>Water Inje Mass Cum SCTR</string>
+                  <string>Water Inje Mass Rate SCTR</string>
+                  <string>Water Inje Rate SCTR</string>
+                  <string>Water Mass SC SCTR</string>
+                  <string>Water Oil Ratio SCTR</string>
+                  <string>Water Pore Vol Injected - % SCTR</string>
+                  <string>Water Pore Vol Injected - SCTR</string>
+                  <string>Water Prod Cum SCTR</string>
+                  <string>Water Prod Rate SCTR</string>
+                  <string>Water Recovery Factor SCTR</string>
+                  <string>Water Recovery Factor old SCTR</string>
+                  <string>Water Volume RC SCTR</string>
+                  <string>Water Volume SC SCTR</string>
+                  <string>Wet Gas Cumulative Prod. Moles(CO2) SC</string>
+                  <string>Wet Gas Cumulative Prod. Moles(CH4) SC</string>
+                  <string>Wet Gas Molar Prod. Rate(CO2) SC</string>
+                  <string>Wet Gas Molar Prod. Rate(CH4) SC</string>
+                  <string>Wet Gas Prod Cum SCTR</string>
+                  <string>Wet Gas Prod Rate SCTR</string>
+                </PropertyNames>
+              </Origin>
+              <Origin>
+                <Source>Reservoir</Source>
+                <Type>LAYERS</Type>
+                <OriginNames>
+                  <string>CO2_INJECTOR{31,31,1}</string>
+                  <string>PROD{2,1,1}</string>
+                </OriginNames>
+                <PropertyNames>
+                  <string>Bottom Hole Fluid Rate RC</string>
+                  <string>Cumulative Bottom Hole Fluid RC</string>
+                  <string>Cumulative Gas Oil Ratio SC</string>
+                  <string>Cumulative Gas RC</string>
+                  <string>Cumulative Gas SC</string>
+                  <string>Cumulative INL SC</string>
+                  <string>Cumulative Liquid RC</string>
+                  <string>Cumulative Liquid SC</string>
+                  <string>Cumulative Oil RC</string>
+                  <string>Cumulative Oil SC</string>
+                  <string>Cumulative WOR SC</string>
+                  <string>Cumulative WTG SC</string>
+                  <string>Cumulative Water RC</string>
+                  <string>Cumulative Water SC</string>
+                  <string>Fluid Rate SC</string>
+                  <string>Fluid Rate SC - Instantaneous On-time</string>
+                  <string>Gas INL Ratio SC</string>
+                  <string>Gas Oil Ratio RC</string>
+                  <string>Gas Oil Ratio SC</string>
+                  <string>Gas Rate RC</string>
+                  <string>Gas Rate SC</string>
+                  <string>Gas Rate SC - Daily</string>
+                  <string>Gas Rate SC - Instantaneous On-time</string>
+                  <string>Gas Rate SC - Monthly</string>
+                  <string>Gas Rate SC - Quarterly</string>
+                  <string>Gas Rate SC - Weekly</string>
+                  <string>Gas Rate SC - Yearly</string>
+                  <string>Gas Water Ratio RC</string>
+                  <string>Gas Water Ratio SC</string>
+                  <string>Gas Wet Gas Ratio SC</string>
+                  <string>INL Oil Ratio SC</string>
+                  <string>INL Rate SC</string>
+                  <string>INL Rate SC - Instantaneous On-time</string>
+                  <string>INL Rate SC - Monthly</string>
+                  <string>INL Rate SC - Quarterly</string>
+                  <string>INL Rate SC - Weekly</string>
+                  <string>INL Rate SC - Yearly</string>
+                  <string>INL Wet Gas Ratio SC</string>
+                  <string>Liquid Rate RC</string>
+                  <string>Liquid Rate SC</string>
+                  <string>Liquid Rate SC - Daily</string>
+                  <string>Liquid Rate SC - Instantaneous On-time</string>
+                  <string>Liquid Rate SC - Monthly</string>
+                  <string>Liquid Rate SC - Quarterly</string>
+                  <string>Liquid Rate SC - Weekly</string>
+                  <string>Liquid Rate SC - Yearly</string>
+                  <string>Oil Cut RC</string>
+                  <string>Oil Cut SC</string>
+                  <string>Oil Cut SC - %</string>
+                  <string>Oil Gas Ratio SC</string>
+                  <string>Oil Rate RC</string>
+                  <string>Oil Rate SC</string>
+                  <string>Oil Rate SC - Daily</string>
+                  <string>Oil Rate SC - Instantaneous On-time</string>
+                  <string>Oil Rate SC - Monthly</string>
+                  <string>Oil Rate SC - Quarterly</string>
+                  <string>Oil Rate SC - Weekly</string>
+                  <string>Oil Rate SC - Yearly</string>
+                  <string>On-time Fraction</string>
+                  <string>Period Gas Production - Monthly SC</string>
+                  <string>Period Gas Production - Yearly SC</string>
+                  <string>Period INL Production - Monthly SC</string>
+                  <string>Period INL Production - Yearly SC</string>
+                  <string>Period Oil Production - Monthly SC</string>
+                  <string>Period Oil Production - Yearly SC</string>
+                  <string>Period WTG Production - Monthly SC</string>
+                  <string>Period WTG Production - Yearly SC</string>
+                  <string>Period Water Production - Monthly SC</string>
+                  <string>Period Water Production - Yearly SC</string>
+                  <string>Status (0=open, 1=closed, 2=auto, 3=plugged)</string>
+                  <string>WTG Rate SC</string>
+                  <string>WTG Rate SC - Instantaneous On-time</string>
+                  <string>WTG Rate SC - Monthly</string>
+                  <string>WTG Rate SC - Quarterly</string>
+                  <string>WTG Rate SC - Weekly</string>
+                  <string>WTG Rate SC - Yearly</string>
+                  <string>Water Cut RC</string>
+                  <string>Water Cut SC</string>
+                  <string>Water Cut SC - %</string>
+                  <string>Water Gas Ratio RC</string>
+                  <string>Water Gas Ratio SC</string>
+                  <string>Water INL Ratio SC</string>
+                  <string>Water Oil Ratio RC</string>
+                  <string>Water Oil Ratio SC</string>
+                  <string>Water Rate RC</string>
+                  <string>Water Rate SC</string>
+                  <string>Water Rate SC - Daily</string>
+                  <string>Water Rate SC - Instantaneous On-time</string>
+                  <string>Water Rate SC - Monthly</string>
+                  <string>Water Rate SC - Quarterly</string>
+                  <string>Water Rate SC - Weekly</string>
+                  <string>Water Rate SC - Yearly</string>
+                  <string>Water Wet Gas Ratio SC</string>
+                  <string>Well Block Pres. Derivative</string>
+                  <string>Well Block Pressure</string>
+                  <string>Well Pressure</string>
+                  <string>Well Pressure Derivative</string>
+                </PropertyNames>
+              </Origin>
+              <Origin>
+                <Source>Reservoir</Source>
+                <Type>LEASES</Type>
+                <OriginNames />
+                <PropertyNames />
+              </Origin>
+              <Origin>
+                <Source>Reservoir</Source>
+                <Type>BLOCK</Type>
+                <OriginNames />
+                <PropertyNames>
+                  <string>Grid Fundamental Layer Number</string>
+                  <string>Gross Block Volume</string>
+                  <string>Grid Bottom</string>
+                  <string>Grid Centroid X</string>
+                  <string>Grid Centroid Y</string>
+                  <string>Grid Thickness</string>
+                  <string>Grid Top</string>
+                  <string>Grid Connection Group Number</string>
+                  <string>Gas Mass Density</string>
+                  <string>Water Mass Density</string>
+                  <string>Molality(CO2)</string>
+                  <string>Molality(CH4)</string>
+                  <string>Net Pay</string>
+                  <string>Grid Paydepth</string>
+                  <string>Permeability I</string>
+                  <string>Permeability J</string>
+                  <string>Permeability K</string>
+                  <string>Pressure</string>
+                  <string>Gas Saturation</string>
+                  <string>Water Saturation</string>
+                  <string>Gas Viscosity</string>
+                  <string>Water Viscosity</string>
+                  <string>Water Mole Fraction(CO2)</string>
+                  <string>Water Mole Fraction(CH4)</string>
+                  <string>Water Mole Fraction(WATER)</string>
+                  <string>Global Mole Fraction(CO2)</string>
+                  <string>Global Mole Fraction(CH4)</string>
+                </PropertyNames>
+              </Origin>
+            </Origins2018>
+            <SpatialPropertyTimestamps />
+            <FlowPropertyTimestamps />
+            <ComponentNames>
+              <string>CO2</string>
+              <string>CH4</string>
+            </ComponentNames>
+            <ContainGeomechanicsFile>false</ContainGeomechanicsFile>
+          </BaseCaseMetadata>
+          <FieldDataStore>
+            <Guid>8ad8c01e-6a9d-44a3-878e-d979416c7dc4</Guid>
+            <MyCreatorInfo>
+              <Major>0</Major>
+              <Minor>0</Minor>
+              <Build>0</Build>
+              <Revision>0</Revision>
+            </MyCreatorInfo>
+            <Compression>Deflate</Compression>
+            <SourceFilePathList />
+            <CompressedTsData>er97v419RW6OQllqUXFmfp6tkqGegZJCal5yfkpmXrqtUmlJmq6Fkr0dL5eNY1FRYqV/Wkhmbmpw
+alFmarFLYkmiAlBzXrFVRXGmrVJGSUmBlb5+eXm5XrmxXn5Rur6RgYGhfoSvT3ByRmpuom5mXnFJ
+Yl5yqhJcVwphXUoK+nYAAAAA//8DAA==</CompressedTsData>
+            <CompressedPvdData>er97v419RW6OQllqUXFmfp6tkqGegZJCal5yfkpmXrqtUmlJmq6Fkr0dL5eNY1FRYqV/WkBZikti
+SaICUFdesVVFcaatUkZJSYGVvn55ebleubFeflG6vpGBgaF+hK9PcHJGam6ibmZecUliXnKqElxX
+CmFdSgr6dgAAAAD//wMA</CompressedPvdData>
+          </FieldDataStore>
+          <ExternalFilesExtensions />
+          <BaseDatRelativePath>..\CMG\SimpleSynthetic\en\En1\SimpleSynthetic1-2.dat</BaseDatRelativePath>
+          <BaseResultsRelativePath />
+          <CmmRelativePath />
+          <SchedulerMode>JobServiceOrLauncher</SchedulerMode>
+          <WriteSimulationLogFileInExecutionHost>false</WriteSimulationLogFileInExecutionHost>
+          <WriteSimulationOutputFilesInExecutionHost>true</WriteSimulationOutputFilesInExecutionHost>
+          <DisableWrst>true</DisableWrst>
+          <DisableWprnGrid>true</DisableWprnGrid>
+          <DisableWsrfGrid>true</DisableWsrfGrid>
+          <DisableSecCheck>true</DisableSecCheck>
+          <IsCloudNodeTypeEnabled>false</IsCloudNodeTypeEnabled>
+        </BlackBox>
+      </BlackBoxes>
+      <RobustFunctionFormula />
+      <SelectedBuilderExePath />
+      <SelectedResultsExePath />
+      <SrWorkingUnit>DatasetOutUnit</SrWorkingUnit>
+      <IsRobustFunctionFormulaType>false</IsRobustFunctionFormulaType>
+      <WeightStdev>0</WeightStdev>
+    </BlackBoxContainer>
+    <SrDataSeries>
+      <Guid>f0a8be5e-e635-4ec9-b192-7e7064007a00</Guid>
+      <WellTrajFileInfoList />
+      <LinearPathInfoList />
+      <OriginalTsCollection>
+        <Guid>9dd3c4c2-db1a-4b1f-9989-322c2be89e00</Guid>
+        <OriginalTimeSeries />
+      </OriginalTsCollection>
+      <UserDefinedTsCollection>
+        <Guid>83e030e5-888e-4b41-a0be-2c50ad5b41b2</Guid>
+        <UserDefinedTimeSeries />
+      </UserDefinedTsCollection>
+      <PvdSeriesCollection>
+        <Guid>2b453457-e356-480e-9921-03a780e44751</Guid>
+        <PropertyVsDistanceSeries />
+      </PvdSeriesCollection>
+    </SrDataSeries>
+    <Parameterization>
+      <Guid>cddb7524-b210-4d5f-8aa6-0d848552df7e</Guid>
+      <ParameterConstraints />
+      <ParCollection>
+        <Guid>40a5eb90-10d5-4304-b4da-c0c3debfea47</Guid>
+        <Parameters />
+      </ParCollection>
+      <ParameterCorrelations>
+        <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+          <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="Parameter_x0020_Correlations" msdata:Locale="">
+            <xs:complexType>
+              <xs:choice minOccurs="0" maxOccurs="unbounded">
+                <xs:element name="Parameter_x0020_Correlations" msdata:Locale="">
+                  <xs:complexType>
+                    <xs:sequence>
+                      <xs:element name="Guid" msdata:ReadOnly="true" type="xs:string" default="" />
+                      <xs:element name="Parameter" msdata:ReadOnly="true" type="xs:string" default="" minOccurs="0" />
+                    </xs:sequence>
+                  </xs:complexType>
+                </xs:element>
+              </xs:choice>
+            </xs:complexType>
+            <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+              <xs:selector xpath=".//Parameter_x0020_Correlations" />
+              <xs:field xpath="Guid" />
+            </xs:unique>
+          </xs:element>
+        </xs:schema>
+        <diffgr:diffgram xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:diffgr="urn:schemas-microsoft-com:xml-diffgram-v1" />
+      </ParameterCorrelations>
+      <WellRecurrentEventCollection>
+        <Guid>0ef55b5c-a240-4698-8677-a8fac053de7a</Guid>
+        <Events />
+      </WellRecurrentEventCollection>
+      <PreSimCommandCollection>
+        <Guid>5398ef50-f3b3-415d-86d1-f7b58ebdf258</Guid>
+        <PreSimulationCommands />
+      </PreSimCommandCollection>
+    </Parameterization>
+    <ObjectiveFunctions>
+      <Guid>cb6e896f-43b7-4498-abb2-7df476c53ad3</Guid>
+      <CharacteristicDateTimes>
+        <Guid>d9dc100f-f835-4e1d-8d0c-a519fa0f2156</Guid>
+        <BuiltInFixedDateTimes>
+          <FixedDateTime>
+            <Guid>59198bed-ef7d-4442-b087-10c610723613</Guid>
+            <Name>BaseCaseStart</Name>
+            <DateTimeValue>2022-01-01T00:00:00</DateTimeValue>
+          </FixedDateTime>
+          <FixedDateTime>
+            <Guid>fa706040-79d1-40cd-93d8-e285eb4abeaa</Guid>
+            <Name>BaseCaseStop</Name>
+            <DateTimeValue>2022-02-21T00:00:00</DateTimeValue>
+          </FixedDateTime>
+        </BuiltInFixedDateTimes>
+        <FixedDateTimes />
+        <DynamicDateTimesParamter />
+        <DynamicDateTimesOriginalTs />
+        <DynamicDateTimesUserDefinedTs />
+      </CharacteristicDateTimes>
+      <SimpleSimulationResults>
+        <Guid>70d91b84-4cf0-4f9f-9ff5-98bade2d889f</Guid>
+        <SimpleResultFromOriginalTs />
+        <SimpleResultFromUserDefinedTs />
+        <SimpleDurations />
+      </SimpleSimulationResults>
+      <HistoryMatchObjectives>
+        <Guid>c078b250-c5fa-43eb-ad54-e747d2942288</Guid>
+        <LocalHmErrorDefinitions />
+        <GlobalHmError>
+          <Guid>6be91e04-7a3a-4294-b778-db1ff181944d</Guid>
+          <Name>GlobalHmError</Name>
+          <UnitLabel>%</UnitLabel>
+          <GlobalHmErrorMethod>WeightedAverage</GlobalHmErrorMethod>
+        </GlobalHmError>
+      </HistoryMatchObjectives>
+      <NpvObjectives>
+        <Guid>1f51bd60-a936-4ad2-a95c-f523097b2bac</Guid>
+        <LocalNpvDefinitions />
+        <FieldNpv>
+          <Guid>7e8fb8f4-e10d-4b96-b3e3-67f689a76750</Guid>
+          <Name>FieldNPV</Name>
+          <UnitLabel />
+        </FieldNpv>
+      </NpvObjectives>
+      <AdvancedObjFunCollection>
+        <Guid>2da3453f-372b-4836-9eff-18f0ce898624</Guid>
+        <AdvancedObjFuns />
+      </AdvancedObjFunCollection>
+      <GlobalObjFunCollection>
+        <Guid>de2b15cb-0f2a-4269-a199-128e77f1e797</Guid>
+        <NominalUserDefinedGlobals />
+      </GlobalObjFunCollection>
+      <ObjFunConstraintCollection>
+        <Guid>c50bc64e-d5e5-4ca5-8261-5577b9e23376</Guid>
+        <SoftConstraints />
+      </ObjFunConstraintCollection>
+      <CachedUnitLabels />
+    </ObjectiveFunctions>
+  </Input>
+  <ControlCentre>
+    <Guid>286cf238-2252-401f-880b-140daa4c7452</Guid>
+    <IsFilteredExperiments>false</IsFilteredExperiments>
+    <EngineSettings>
+      <Guid>250433b9-d87a-45b4-a187-780717047b94</Guid>
+      <ManualEngine>
+        <Guid>b9518559-2873-4040-81bc-2f568017c956</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+      </ManualEngine>
+      <ExternalEngine>
+        <Guid>854b03cd-0c7e-45b4-9255-651e13992f2c</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+        <PathofExternalExe />
+        <ArgofExternalExe />
+        <RunExeEachIteration>false</RunExeEachIteration>
+        <PathofPreviousGenerationTable />
+        <PathofNewGenerationTable />
+      </ExternalEngine>
+      <RsmEngine>
+        <Guid>6a8e2d3a-451a-4805-ba50-e57d8c502c78</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+      </RsmEngine>
+      <OpaatEngine>
+        <Guid>f8a34d81-ff0a-4356-891b-c0bd5b388542</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+        <HistoryReferenceExperimentIds />
+      </OpaatEngine>
+      <McsProxyEngine>
+        <Guid>afaeb7ce-689d-4151-ab0c-f6dc22a081e2</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+      </McsProxyEngine>
+      <McsSimulatorEngine>
+        <Guid>59903fcc-9001-4a4a-8ce5-e84a50e9b1e0</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+      </McsSimulatorEngine>
+      <UaPosteriorSamplesEngine>
+        <Guid>ebd1b82e-bea7-45a7-8636-11d4f45280f5</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+      </UaPosteriorSamplesEngine>
+      <DeceEngine>
+        <Guid>9469572f-0e80-494a-8c70-4ec40a2060b9</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+        <GlobalObjFunGuid>00000000-0000-0000-0000-000000000000</GlobalObjFunGuid>
+        <Direction>Minimize</Direction>
+      </DeceEngine>
+      <PsoEngine>
+        <Guid>c07edc0f-437a-4fe2-a213-9bdbd3436937</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+        <GlobalObjFunGuid>00000000-0000-0000-0000-000000000000</GlobalObjFunGuid>
+        <Direction>Minimize</Direction>
+        <IsParetoPSO>false</IsParetoPSO>
+        <SecondDirectionGlobalObjFunGuid>00000000-0000-0000-0000-000000000000</SecondDirectionGlobalObjFunGuid>
+        <SecondDirectionDirection>Minimize</SecondDirectionDirection>
+        <ThirdDirectionGlobalObjFunGuid>00000000-0000-0000-0000-000000000000</ThirdDirectionGlobalObjFunGuid>
+        <ThirdDirectionDirection>Minimize</ThirdDirectionDirection>
+        <MaxLeaderSize>25</MaxLeaderSize>
+      </PsoEngine>
+      <DeEngine>
+        <Guid>d92be49d-7a04-4a70-bc1e-d5b6f0a4ce9b</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+        <GlobalObjFunGuid>00000000-0000-0000-0000-000000000000</GlobalObjFunGuid>
+        <Direction>Minimize</Direction>
+      </DeEngine>
+      <LhdPlusProxyEngine>
+        <Guid>c9b7f2a7-0466-4402-8db7-de1972db1e3e</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+        <GlobalObjFunGuid>00000000-0000-0000-0000-000000000000</GlobalObjFunGuid>
+        <Direction>Minimize</Direction>
+      </LhdPlusProxyEngine>
+      <RandomBruteForceEngine>
+        <Guid>b50b83fd-99bd-4c28-ac33-ec703ad2fdb7</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+        <GlobalObjFunGuid>00000000-0000-0000-0000-000000000000</GlobalObjFunGuid>
+        <Direction>Minimize</Direction>
+      </RandomBruteForceEngine>
+      <BayesEngine>
+        <Guid>605c0216-7636-45f1-a06e-4fb818a707fd</Guid>
+        <Status>New</Status>
+        <StartDateTimeUtc>9999-08-15T11:55:28Z</StartDateTimeUtc>
+        <StopDateTimeUtc>9999-08-15T11:55:28Z</StopDateTimeUtc>
+        <NTargetExperiments>800</NTargetExperiments>
+        <GlobalObjFunGuid>00000000-0000-0000-0000-000000000000</GlobalObjFunGuid>
+        <Direction>Minimize</Direction>
+      </BayesEngine>
+      <StudyType>NominalOptimization</StudyType>
+      <SelectedEngineGuid>9469572f-0e80-494a-8c70-4ec40a2060b9</SelectedEngineGuid>
+    </EngineSettings>
+    <ExperimentTable>
+      <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+        <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="CMOST_x0020_Experiment_x0020_Table" msdata:Locale="">
+          <xs:complexType>
+            <xs:choice minOccurs="0" maxOccurs="unbounded">
+              <xs:element name="CMOST_x0020_Experiment_x0020_Table" msdata:Locale="" msdata:FilterInformation="">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="ID" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:Category="General" type="xs:int" />
+                    <xs:element name="Generator" msdata:ReadOnly="true" msprop:Category="General" type="xs:string" default="" minOccurs="0" />
+                    <xs:element name="Status" msdata:DataType="CMG.CmostPlus.Experiments.ExperimentStatus, CMG.CmostPlus.Experiments, Version=2022.40.0.0, Culture=neutral, PublicKeyToken=null" msdata:ReadOnly="true" msprop:Category="General" type="xs:anyType" minOccurs="0" />
+                    <xs:element name="ResultStatus" msdata:DataType="CMG.CmostPlus.Experiments.ExperimentResultStatus, CMG.CmostPlus.Experiments, Version=2022.40.0.0, Culture=neutral, PublicKeyToken=null" msdata:ReadOnly="true" msdata:Caption="Result Status" msprop:Category="General" type="xs:anyType" minOccurs="0" />
+                    <xs:element name="ProxyRole" msdata:DataType="CMG.CmostPlus.Experiments.ProxyModellingRole, CMG.CmostPlus.Experiments, Version=2022.40.0.0, Culture=neutral, PublicKeyToken=null" msdata:ReadOnly="true" msdata:Caption="Proxy Role" msprop:Category="General" type="xs:anyType" minOccurs="0" />
+                    <xs:element name="KeepSr" msdata:DataType="CMG.CmostPlus.Experiments.KeepSrOptions, CMG.CmostPlus.Experiments, Version=2022.40.0.0, Culture=neutral, PublicKeyToken=null" msdata:ReadOnly="true" msdata:Caption="Keep SR" msprop:Category="General" type="xs:anyType" minOccurs="0" />
+                    <xs:element name="HasSr" msdata:ReadOnly="true" msdata:Caption="Has SR" msprop:Category="General" type="xs:boolean" default="false" minOccurs="0" />
+                    <xs:element name="IsOptimal" msdata:ReadOnly="true" msdata:Caption="Optimal" msprop:Category="General" type="xs:boolean" default="false" minOccurs="0" />
+                    <xs:element name="Rating" msprop:Category="General" type="xs:int" default="0" minOccurs="0" />
+                    <xs:element name="ExecutionNode" msdata:ReadOnly="true" msdata:Caption="Execution Node" msprop:Category="General" type="xs:string" default="" minOccurs="0" />
+                    <xs:element name="DatasetPath" msdata:ReadOnly="true" msdata:Caption="Derived Case Name" msprop:Category="General" type="xs:string" default="" minOccurs="0" />
+                    <xs:element name="ParameterChanged" msdata:ReadOnly="true" msdata:Caption="ParChanged" msprop:Category="General" type="xs:boolean" default="false" minOccurs="0" />
+                    <xs:element name="RepeatCount" msdata:ReadOnly="true" msprop:Category="General" type="xs:int" default="1" minOccurs="0" />
+                    <xs:element name="McmcCount" msdata:ReadOnly="true" msdata:Caption="MCMC Count" msprop:Category="General" type="xs:int" default="0" minOccurs="0" />
+                    <xs:element name="Comment" msdata:ReadOnly="true" msprop:Category="General" type="xs:string" default="" minOccurs="0" />
+                    <xs:element name="ProcessedAtUtc" msdata:ReadOnly="true" msprop:Category="General" type="xs:dateTime" default="1000-06-08T16:45:22+09:00" minOccurs="0" />
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:choice>
+          </xs:complexType>
+          <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+            <xs:selector xpath=".//CMOST_x0020_Experiment_x0020_Table" />
+            <xs:field xpath="ID" />
+          </xs:unique>
+        </xs:element>
+      </xs:schema>
+      <diffgr:diffgram xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:diffgr="urn:schemas-microsoft-com:xml-diffgram-v1">
+        <DocumentElement>
+          <CMOST_x0020_Experiment_x0020_Table diffgr:id="CMOST Experiment Table1" msdata:rowOrder="0" diffgr:hasChanges="inserted">
+            <ID>0</ID>
+            <Generator>Reuse</Generator>
+            <Status>7</Status>
+            <ResultStatus>6</ResultStatus>
+            <ProxyRole>2</ProxyRole>
+            <KeepSr>1</KeepSr>
+            <HasSr>true</HasSr>
+            <IsOptimal>false</IsOptimal>
+            <Rating>0</Rating>
+            <ExecutionNode></ExecutionNode>
+            <DatasetPath></DatasetPath>
+            <ParameterChanged>false</ParameterChanged>
+            <RepeatCount>1</RepeatCount>
+            <McmcCount>0</McmcCount>
+            <Comment></Comment>
+            <ProcessedAtUtc>1000-06-08T07:45:22+09:00</ProcessedAtUtc>
+          </CMOST_x0020_Experiment_x0020_Table>
+        </DocumentElement>
+      </diffgr:diffgram>
+    </ExperimentTable>
+    <ProxyManager>
+      <Guid>2b5ceb12-c9a2-46ba-9a9b-ad3813e23b75</Guid>
+      <ProxyType>PolynomialRegression</ProxyType>
+      <RsmType>FindTheBest</RsmType>
+      <NnOptions>RBF</NnOptions>
+      <NnConfig>6</NnConfig>
+      <AnisotropyNeuralNetwork>true</AnisotropyNeuralNetwork>
+      <NumberOfDashboardRows>1</NumberOfDashboardRows>
+      <NumberOfDashboardColumns>1</NumberOfDashboardColumns>
+      <SelectedPlots />
+      <CurrentPage>1</CurrentPage>
+      <ShowObjectiveFunctionDataTable>false</ShowObjectiveFunctionDataTable>
+    </ProxyManager>
+    <SimulationManager>
+      <Guid>c5fb2f5a-0f80-4992-87d1-6c3d8e8460b5</Guid>
+      <CmgJobs />
+      <Schedulers>
+        <Scheduler>
+          <Guid>e4293f12-8695-4fe1-9de8-0ea03ab8c2b7</Guid>
+          <Active>false</Active>
+          <SchedulerName>Local</SchedulerName>
+          <SchedulerType>Local</SchedulerType>
+          <MaxConcurrentJobs>1</MaxConcurrentJobs>
+          <MaxNFailedJobs>25</MaxNFailedJobs>
+          <WorkPlan>AllTime</WorkPlan>
+          <JobPriority>Low</JobPriority>
+          <AddlSchedulerSubmitSwitches />
+          <ComputerName />
+        </Scheduler>
+        <Scheduler>
+          <Guid>9ac900b7-b44e-40f3-8bc4-e84c171695b8</Guid>
+          <Active>false</Active>
+          <SchedulerName>CMG Cloud</SchedulerName>
+          <SchedulerType>CMGCloudScheduler</SchedulerType>
+          <MaxConcurrentJobs>1</MaxConcurrentJobs>
+          <MaxNFailedJobs>25</MaxNFailedJobs>
+          <WorkPlan>AllTime</WorkPlan>
+          <JobPriority>Low</JobPriority>
+          <AddlSchedulerSubmitSwitches />
+          <ComputerName />
+        </Scheduler>
+      </Schedulers>
+    </SimulationManager>
+    <EventManager>
+      <Events />
+      <ShowEventOption>ShowAll</ShowEventOption>
+    </EventManager>
+    <CachedExperimentFilter>
+      <Guid>6cf3fc7a-0d96-49b2-a7d0-0d60d57922b1</Guid>
+      <Clauses />
+    </CachedExperimentFilter>
+    <ColumnNamesToHideInExperimentTable />
+  </ControlCentre>
+  <Result>
+    <Guid>27d00aba-0674-478c-8bb2-6438a25ef803</Guid>
+    <ParameterResults>
+      <ProgressResults />
+      <HistogramResults />
+      <HistogramResultsFiltered />
+      <CrossPlotResults />
+      <RunProgressHeadNodeSettings>
+        <HeadNodeNRows>2</HeadNodeNRows>
+        <HeadNodeNColumns>2</HeadNodeNColumns>
+        <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+        <CheckedHeadNodeColumnNames />
+        <CheckedMultiHeadNodeColumnNames />
+      </RunProgressHeadNodeSettings>
+      <AllHistogramHeadNodeSettings>
+        <HeadNodeNRows>2</HeadNodeNRows>
+        <HeadNodeNColumns>2</HeadNodeNColumns>
+        <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+        <CheckedHeadNodeColumnNames />
+        <CheckedMultiHeadNodeColumnNames />
+      </AllHistogramHeadNodeSettings>
+      <FilteredHistogramHeadNodeSettings>
+        <HeadNodeNRows>2</HeadNodeNRows>
+        <HeadNodeNColumns>2</HeadNodeNColumns>
+        <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+        <CheckedHeadNodeColumnNames />
+        <CheckedMultiHeadNodeColumnNames />
+      </FilteredHistogramHeadNodeSettings>
+      <CrossPlotHeadNodeSettings>
+        <HeadNodeNRows>2</HeadNodeNRows>
+        <HeadNodeNColumns>2</HeadNodeNColumns>
+        <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+        <CheckedHeadNodeColumnNames />
+        <CheckedMultiHeadNodeColumnNames />
+      </CrossPlotHeadNodeSettings>
+    </ParameterResults>
+    <TimeSeriesResults>
+      <TsProgressResults />
+    </TimeSeriesResults>
+    <PvdResults>
+      <PvdProgressResults />
+    </PvdResults>
+    <ObjFunResults>
+      <ProgressResults />
+      <BoxPlotResults />
+      <StackedBarResults />
+      <HistogramResults />
+      <CrossPlotResults />
+      <OpaatResults />
+      <ParetoResults />
+      <ScalarProxyResults />
+      <RunProgressHeadNodeSettings>
+        <HeadNodeNRows>2</HeadNodeNRows>
+        <HeadNodeNColumns>2</HeadNodeNColumns>
+        <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+        <CheckedHeadNodeColumnNames />
+        <CheckedMultiHeadNodeColumnNames />
+      </RunProgressHeadNodeSettings>
+      <HistogramHeadNodeSettings>
+        <HeadNodeNRows>2</HeadNodeNRows>
+        <HeadNodeNColumns>2</HeadNodeNColumns>
+        <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+        <CheckedHeadNodeColumnNames />
+        <CheckedMultiHeadNodeColumnNames />
+      </HistogramHeadNodeSettings>
+      <CrossPlotHeadNodeSettings>
+        <HeadNodeNRows>2</HeadNodeNRows>
+        <HeadNodeNColumns>2</HeadNodeNColumns>
+        <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+        <CheckedHeadNodeColumnNames />
+        <CheckedMultiHeadNodeColumnNames />
+      </CrossPlotHeadNodeSettings>
+      <StackedBarHeadNodeSettings>
+        <HeadNodeNRows>2</HeadNodeNRows>
+        <HeadNodeNColumns>2</HeadNodeNColumns>
+        <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+        <CheckedHeadNodeColumnNames />
+        <CheckedMultiHeadNodeColumnNames />
+      </StackedBarHeadNodeSettings>
+      <OpaatHeadNodeSettings>
+        <HeadNodeNRows>2</HeadNodeNRows>
+        <HeadNodeNColumns>2</HeadNodeNColumns>
+        <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+        <CheckedHeadNodeColumnNames />
+        <CheckedMultiHeadNodeColumnNames />
+      </OpaatHeadNodeSettings>
+      <ParetoHeadNodeSettings>
+        <HeadNodeNRows>2</HeadNodeNRows>
+        <HeadNodeNColumns>2</HeadNodeNColumns>
+        <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+        <CheckedHeadNodeColumnNames />
+        <CheckedMultiHeadNodeColumnNames />
+      </ParetoHeadNodeSettings>
+      <ScalarProxyHeadNodeSettings>
+        <HeadNodeNRows>2</HeadNodeNRows>
+        <HeadNodeNColumns>2</HeadNodeNColumns>
+        <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+        <CheckedHeadNodeColumnNames />
+        <CheckedMultiHeadNodeColumnNames />
+      </ScalarProxyHeadNodeSettings>
+      <BoxPlotHeadNodeSettings>
+        <HeadNodeNRows>2</HeadNodeNRows>
+        <HeadNodeNColumns>2</HeadNodeNColumns>
+        <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+        <CheckedHeadNodeColumnNames />
+        <CheckedMultiHeadNodeColumnNames />
+      </BoxPlotHeadNodeSettings>
+    </ObjFunResults>
+    <TimeSeriesHeadNodeSettings>
+      <HeadNodeNRows>2</HeadNodeNRows>
+      <HeadNodeNColumns>2</HeadNodeNColumns>
+      <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+      <CheckedHeadNodeColumnNames />
+      <CheckedMultiHeadNodeColumnNames />
+    </TimeSeriesHeadNodeSettings>
+    <PvdHeadNodeSettings>
+      <HeadNodeNRows>2</HeadNodeNRows>
+      <HeadNodeNColumns>2</HeadNodeNColumns>
+      <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+      <CheckedHeadNodeColumnNames />
+      <CheckedMultiHeadNodeColumnNames />
+    </PvdHeadNodeSettings>
+    <ParametersHeadNodeSettings>
+      <HeadNodeNRows>2</HeadNodeNRows>
+      <HeadNodeNColumns>2</HeadNodeNColumns>
+      <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+      <CheckedHeadNodeColumnNames />
+      <CheckedMultiHeadNodeColumnNames />
+    </ParametersHeadNodeSettings>
+    <ObjectFunctionHeadNodeSettings>
+      <HeadNodeNRows>2</HeadNodeNRows>
+      <HeadNodeNColumns>2</HeadNodeNColumns>
+      <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+      <CheckedHeadNodeColumnNames />
+      <CheckedMultiHeadNodeColumnNames />
+    </ObjectFunctionHeadNodeSettings>
+    <ResultAnalysesHeadNodeSettings>
+      <HeadNodeNRows>2</HeadNodeNRows>
+      <HeadNodeNColumns>2</HeadNodeNColumns>
+      <HeadNodeCurrentPage>0</HeadNodeCurrentPage>
+      <CheckedHeadNodeColumnNames />
+      <CheckedMultiHeadNodeColumnNames />
+    </ResultAnalysesHeadNodeSettings>
+  </Result>
+  <IsRobustStudyType>false</IsRobustStudyType>
+</CmostStudy>

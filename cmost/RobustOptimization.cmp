@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CmostProject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Guid>d5af1ab1-af06-4b5b-b9b8-e0be359fbaf5</Guid>
+  <UseDedicatedCmpd>true</UseDedicatedCmpd>
+  <StudyReferences>
+    <StudyReference>
+      <Guid>195c586f-aec4-4ff0-b7cb-4943a7346f7c</Guid>
+      <StudyFileName>SimpleSynthetic.cms</StudyFileName>
+      <DisplayName>SimpleSynthetic</DisplayName>
+      <StudyType>Optimization</StudyType>
+      <LastWriteTime>2026-04-01T00:07:20.9072444+09:00</LastWriteTime>
+      <StudyNotes />
+      <ExperimentNumber>1</ExperimentNumber>
+      <IsRobustStudy>false</IsRobustStudy>
+    </StudyReference>
+    <StudyReference>
+      <Guid>99640614-3c1e-4b2f-860b-b39ce56677c1</Guid>
+      <StudyFileName>Egg.cms</StudyFileName>
+      <DisplayName>Egg</DisplayName>
+      <StudyType>Optimization</StudyType>
+      <LastWriteTime>2026-04-01T00:08:56.5521901+09:00</LastWriteTime>
+      <StudyNotes />
+      <ExperimentNumber>1</ExperimentNumber>
+      <IsRobustStudy>false</IsRobustStudy>
+    </StudyReference>
+    <StudyReference>
+      <Guid>a028a775-386e-4d89-82a9-d3ac8a4d4d1f</Guid>
+      <StudyFileName>Egg_Excel.cms</StudyFileName>
+      <DisplayName>Egg_Excel</DisplayName>
+      <StudyType>Optimization</StudyType>
+      <LastWriteTime>2026-04-17T08:31:00.1315183+09:00</LastWriteTime>
+      <StudyNotes />
+      <ExperimentNumber>415</ExperimentNumber>
+      <IsRobustStudy>false</IsRobustStudy>
+    </StudyReference>
+    <StudyReference>
+      <Guid>dcef8111-6cfc-456d-8677-70135f613b2e</Guid>
+      <StudyFileName>Egg_Excel_DECE.cms</StudyFileName>
+      <DisplayName>Egg_Excel_DECE</DisplayName>
+      <StudyType>Optimization</StudyType>
+      <LastWriteTime>2026-04-21T02:11:54.1601633+09:00</LastWriteTime>
+      <StudyNotes />
+      <ExperimentNumber>197</ExperimentNumber>
+      <IsRobustStudy>false</IsRobustStudy>
+    </StudyReference>
+  </StudyReferences>
+  <MyCreatorInfo>
+    <Major>2024</Major>
+    <Minor>20</Minor>
+    <Build>611</Build>
+    <Revision>1318</Revision>
+  </MyCreatorInfo>
+  <Comments />
+</CmostProject>

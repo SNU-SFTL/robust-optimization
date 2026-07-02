@@ -1,0 +1,77 @@
+# ===== IDE & OS =====
+.idea/
+*.iml
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+.venv/
+venv/
+.env
+
+# ===== MATLAB =====
+*.asv
+*.autosave
+
+# ===== ML / experiment outputs =====
+**/Dataset/
+**/runs/
+**/Raw/
+**/models/
+*.pth
+*.pkl
+*.h5
+*.ckpt
+
+# ===== MATLAB/MAT results =====
+samples_seed*.mat
+result_seed*.mat
+NPV_*.mat
+**/scripts/*.mat
+
+# ===== CMG simulator outputs =====
+*.out
+*.rst
+*.sr3
+*.rwd
+*.rwo
+*.lck
+**/en/
+**/dat/
+*.dat.bak
+
+# Keep CMG input templates
+!**/tpl/*.dat
+
+# ===== CMOST experiment data =====
+*.cmsd/
+*.vdr
+*.vdri
+*.bak
+*.bak2
+
+# ===== Binaries / archives =====
+*.zip
+*.7z
+*.mexw64
+*.mexa64
+
+# ===== Logs =====
+*.log
+cmgjournal.log
+cmgmsg.log
+
+# ===== Large generated results (regenerate from scripts) =====
+*.csv
+*.png
+*.fig
+
+# ===== Local data (not versioned) =====
+data/*
+!data/.gitkeep
